@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ely Cheikh Mourid | AI Expert & Entrepreneur</title>
+
+<!-- Meta Tags for SEO -->
+<meta name="description" content="Professional AI Expert & Entrepreneur specializing in AI/ML Data Annotation, Web Development, and Digital Solutions.">
+<meta name="keywords" content="AI Expert, Machine Learning, Data Annotation, Web Development, Entrepreneur, AI Solutions">
+<meta name="author" content="Ely Cheikh Mourid">
+
+<!-- Open Graph Meta Tags -->
+<meta property="og:title" content="Ely Cheikh Mourid | AI Expert & Entrepreneur">
+<meta property="og:description" content="Professional AI Expert & Entrepreneur specializing in AI/ML Data Annotation and Digital Solutions">
+<meta property="og:image" content="https://i.ibb.co/Vc1yDmjc/IMG-5907.png">
+<meta property="og:url" content="https://elymourid.com">
+<meta property="og:type" content="website">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ely Cheikh Mourid | AI Expert">
+<meta name="twitter:description" content="Professional AI Expert & Entrepreneur">
+<meta name="twitter:image" content="https://i.ibb.co/Vc1yDmjc/IMG-5907.png">
+
+<!-- Favicon -->
+<link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Main CSS -->
+<link rel="stylesheet" href="github-enhanced.css">
+
+<!-- Custom Styles -->
+<style>
+/* Quick inline styles for immediate loading */
+.preload-hidden { opacity: 0; }
+</style>
+</head>
+<body>
+<!-- Loading Screen -->
+<div id="loading">
+<div class="github-loader">
+<div class="github-loader-circle"></div>
+<h3>Initializing Portfolio...</h3>
+<p>Ely Cheikh Mourid - AI Expert & Entrepreneur</p>
+<div class="loading-stats" style="margin-top: 20px; color: #8b949e;">
+<div>Loading components: <span id="loadProgress">0%</span></div>
+<div style="width: 200px; height: 4px; background: #30363d; border-radius: 2px; margin: 10px auto;">
+<div id="loadBar" style="width: 0%; height: 100%; background: #00d4ff; border-radius: 2px; transition: width 0.3s;"></div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Header Navigation -->
+<header class="header">
+<div class="nav-container">
+<!-- Logo -->
+<a href="#home" class="logo">
+<div class="logo-icon">EM</div>
+<div class="logo-text">
+<h1>ELY CHEIKH MOURID</h1>
+<p>AI EXPERT & ENTREPRENEUR</p>
+</div>
+</a>
+
+<!-- Navigation Menu -->
+<nav class="nav-menu">
+<a href="#home" class="nav-link active">
+<i class="fas fa-home"></i> Home
+</a>
+<a href="#about" class="nav-link">
+<i class="fas fa-user"></i> About
+</a>
+<a href="#skills" class="nav-link">
+<i class="fas fa-code"></i> Skills
+</a>
+<a href="#projects" class="nav-link">
+<i class="fas fa-project-diagram"></i> Projects
+</a>
+<a href="#domains" class="nav-link">
+<i class="fas fa-globe"></i> Domains
+</a>
+<a href="#contact" class="nav-link">
+<i class="fas fa-envelope"></i> Contact
+</a>
+</nav>
+
+<!-- Theme Toggle Button -->
+<button class="theme-toggle" aria-label="Toggle theme">
+<i class="fas fa-moon"></i>
+</button>
+</div>
+</header>
+
+<!-- Main Content -->
+<main>
+<!-- Hero Section -->
+<section id="home" class="profile-hero">
+<div class="profile-container">
+<!-- Profile Image -->
+<div class="profile-image-container">
+<img src="https://i.ibb.co/Vc1yDmjc/IMG-5907.png"
+alt="Ely Cheikh Mourid - AI Expert"
+class="profile-image"
+loading="eager">
+<div class="profile-badge">
+<i class="fas fa-star"></i> AI Expert
+</div>
+
+<!-- GitHub Stats -->
+<div class="stats-container" style="margin-top: 40px;">
+<div class="stat-item">
+<span class="stat-number" data-target="50">0</span>
+<span class="stat-label">Projects</span>
+</div>
+<div class="stat-item">
+<span class="stat-number" data-target="100">0</span>
+<span class="stat-label">Clients</span>
+</div>
+<div class="stat-item">
+<span class="stat-number" data-target="5">0</span>
+<span class="stat-label">Years Exp</span>
+</div>
+</div>
+</div>
+
+<!-- Profile Information -->
+<div class="profile-info">
+<div class="profile-title">AI & DATA SCIENCE PROFESSIONAL</div>
+<h1 class="profile-name">Ely Cheikh Mourid</h1>
+
+<div class="profile-role">
+<i class="fas fa-briefcase"></i>
+<span>AI Data Annotator • Remote Freelancer • Entrepreneur</span>
+</div>
+
+<p class="profile-description">
+Specializing in AI/ML Data Annotation, Labeling, and Evaluation with advanced expertise
+in creating intelligent systems. Building innovative digital solutions through AI-powered
+platforms and e-commerce systems. Passionate about transforming complex ideas into
+practical, scalable applications.
+</p>
+
+<!-- Contact Information -->
+<div class="profile-contact">
+<a href="tel:+18044853384" class="contact-item" data-tooltip="Click to call">
+<i class="fas fa-phone-alt"></i>
+<span>+1 (804) 485-3384</span>
+</a>
+
+<a href="mailto:elycheikhmourid1@gmail.com" class="contact-item" data-tooltip="Click to email">
+<i class="fas fa-envelope"></i>
+<span>elycheikhmourid1@gmail.com</span>
+</a>
+
+<div class="contact-item" data-tooltip="Available Worldwide">
+<i class="fas fa-map-marker-alt"></i>
+<span>Remote • Global</span>
+</div>
+</div>
+
+<!-- Action Buttons -->
+<div class="btn-container">
+<a href="#contact" class="btn btn-primary">
+<i class="fas fa-paper-plane"></i> Hire Me
+</a>
+<a href="#projects" class="btn btn-secondary">
+<i class="fas fa-eye"></i> View Projects
+</a>
+<a href="https://github.com/elymourid" target="_blank" class="btn btn-secondary">
+<i class="fab fa-github"></i> GitHub
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="domains-section" style="background: var(--gh-bg-secondary);">
+<div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 var(--space-lg);">
+<h2 class="section-title">About Me</h2>
+
+<div class="about-content" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl); align-items: center;">
+<!-- About Text -->
+<div class="about-text">
+<h3 style="font-size: 24px; margin-bottom: var(--space-md); color: var(--gh-text-primary);">
+Transforming Ideas into Intelligent Solutions
+</h3>
+
+<p style="margin-bottom: var(--space-md); color: var(--gh-text-secondary);">
+With over 5 years of experience in AI and technology, I specialize in creating
+intelligent systems that solve real-world problems. My expertise spans across
+AI/ML data annotation, web development, and digital entrepreneurship.
+</p>
+
+<p style="margin-bottom: var(--space-lg); color: var(--gh-text-secondary);">
+I believe in the power of technology to transform businesses and improve lives.
+My approach combines technical expertise with business acumen to deliver
+solutions that are both innovative and practical.
+</p>
+
+<div style="display: flex; gap: var(--space-md); flex-wrap: wrap;">
+<div class="badge badge-primary">AI/ML Expert</div>
+<div class="badge badge-secondary">Full-Stack Dev</div>
+<div class="badge">Entrepreneur</div>
+<div class="badge">Problem Solver</div>
+</div>
+</div>
+
+<!-- Expertise Cards -->
+<div class="expertise-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-md);">
+<div class="expertise-card" style="background: var(--gh-bg-tertiary); padding: var(--space-md); border-radius: 8px; border: 1px solid var(--gh-border);">
+<div style="color: #00d4ff; font-size: 20px; margin-bottom: 8px;">
+<i class="fas fa-robot"></i>
+</div>
+<h4 style="font-size: 16px; margin-bottom: 4px;">AI/ML Development</h4>
+<p style="font-size: 13px; color: var(--gh-text-secondary);">Advanced machine learning solutions</p>
+</div>
+
+<div class="expertise-card" style="background: var(--gh-bg-tertiary); padding: var(--space-md); border-radius: 8px; border: 1px solid var(--gh-border);">
+<div style="color: #00d4ff; font-size: 20px; margin-bottom: 8px;">
+<i class="fas fa-code"></i>
+</div>
+<h4 style="font-size: 16px; margin-bottom: 4px;">Web Development</h4>
+<p style="font-size: 13px; color: var(--gh-text-secondary);">Full-stack applications</p>
+</div>
+
+<div class="expertise-card" style="background: var(--gh-bg-tertiary); padding: var(--space-md); border-radius: 8px; border: 1px solid var(--gh-border);">
+<div style="color: #00d4ff; font-size: 20px; margin-bottom: 8px;">
+<i class="fas fa-chart-line"></i>
+</div>
+<h4 style="font-size: 16px; margin-bottom: 4px;">Data Analysis</h4>
+<p style="font-size: 13px; color: var(--gh-text-secondary);">Advanced analytics & insights</p>
+</div>
+
+<div class="expertise-card" style="background: var(--gh-bg-tertiary); padding: var(--space-md); border-radius: 8px; border: 1px solid var(--gh-border);">
+<div style="color: #00d4ff; font-size: 20px; margin-bottom: 8px;">
+<i class="fas fa-store"></i>
+</div>
+<h4 style="font-size: 16px; margin-bottom: 4px;">E-commerce</h4>
+<p style="font-size: 13px; color: var(--gh-text-secondary);">Shopify & digital stores</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills-section">
+<div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 var(--space-lg);">
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills-container">
+<!-- AI/ML Skills -->
+<div class="skill-card">
+<div class="skill-header">
+<i class="fas fa-robot"></i>
+<h3 class="skill-name">AI/ML Data Annotation</h3>
+</div>
+<p style="color: var(--gh-text-secondary); margin-bottom: var(--space-md); font-size: 14px;">
+Expert in labeling and annotating data for machine learning models with high accuracy
+</p>
+<div class="skill-level">
+<div class="skill-progress" data-width="95"></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--space-md);">
+<span class="badge">Image Annotation</span>
+<span class="badge">Text Labeling</span>
+<span class="badge">Data Validation</span>
+</div>
+</div>
+
+<!-- Web Development -->
+<div class="skill-card">
+<div class="skill-header">
+<i class="fas fa-code"></i>
+<h3 class="skill-name">Web Development</h3>
+</div>
+<p style="color: var(--gh-text-secondary); margin-bottom: var(--space-md); font-size: 14px;">
+Full-stack development with modern frameworks and AI integration
+</p>
+<div class="skill-level">
+<div class="skill-progress" data-width="90"></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--space-md);">
+<span class="badge">JavaScript</span>
+<span class="badge">React</span>
+<span class="badge">Node.js</span>
+</div>
+</div>
+
+<!-- Data Analysis -->
+<div class="skill-card">
+<div class="skill-header">
+<i class="fas fa-chart-line"></i>
+<h3 class="skill-name">Data Analysis</h3>
+</div>
+<p style="color: var(--gh-text-secondary); margin-bottom: var(--space-md); font-size: 14px;">
+Advanced analytics and insight generation from complex datasets
+</p>
+<div class="skill-level">
+<div class="skill-progress" data-width="88"></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--space-md);">
+<span class="badge">Python</span>
+<span class="badge">Pandas</span>
+<span class="badge">SQL</span>
+</div>
+</div>
+
+<!-- E-commerce -->
+<div class="skill-card">
+<div class="skill-header">
+<i class="fas fa-shopping-cart"></i>
+<h3 class="skill-name">E-commerce</h3>
+</div>
+<p style="color: var(--gh-text-secondary); margin-bottom: var(--space-md); font-size: 14px;">
+Shopify store development and digital product management
+</p>
+<div class="skill-level">
+<div class="skill-progress" data-width="85"></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--space-md);">
+<span class="badge">Shopify</span>
+<span class="badge">WooCommerce</span>
+<span class="badge">Payment APIs</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="domains-section" style="background: var(--gh-bg-secondary);">
+<div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 var(--space-lg);">
+<h2 class="section-title">Featured Projects</h2>
+
+<div class="projects-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-lg);">
+<!-- Project 1 -->
+<div class="domain-card hover-card">
+<div class="domain-icon" style="background: linear-gradient(135deg, #00d4ff, #0099ff);">
+<i class="fas fa-brain"></i>
+</div>
+<h3>AI Prediction System</h3>
+<p class="domain-description">
+Advanced machine learning model for real-time predictions with 95% accuracy.
+Built with Python, TensorFlow, and deployed on cloud infrastructure.
+</p>
+<div style="margin-top: var(--space-md);">
+<a href="#" class="domain-url">
+<i class="fas fa-external-link-alt"></i> View Project
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--space-md);">
+<span class="badge">Python</span>
+<span class="badge">TensorFlow</span>
+<span class="badge">ML</span>
+</div>
+</div>
+
+<!-- Project 2 -->
+<div class="domain-card hover-card">
+<div class="domain-icon" style="background: linear-gradient(135deg, #ff0080, #ff66b2);">
+<i class="fas fa-chart-bar"></i>
+</div>
+<h3>Business Analytics Dashboard</h3>
+<p class="domain-description">
+Interactive dashboard for data visualization and business intelligence.
+Used by 50+ companies for real-time analytics and decision making.
+</p>
+<div style="margin-top: var(--space-md);">
+<a href="#" class="domain-url">
+<i class="fas fa-external-link-alt"></i> View Project
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--space-md);">
+<span class="badge">React</span>
+<span class="badge">D3.js</span>
+<span class="badge">API</span>
+</div>
+</div>
+
+<!-- Project 3 -->
+<div class="domain-card hover-card">
+<div class="domain-icon" style="background: linear-gradient(135deg, #00ffaa, #00cc88);">
+<i class="fas fa-robot"></i>
+</div>
+<h3>Automation Tool</h3>
+<p class="domain-description">
+Workflow automation system that reduces manual tasks by 70%.
+Integrates with multiple platforms and uses AI for smart automation.
+</p>
+<div style="margin-top: var(--space-md);">
+<a href="#" class="domain-url">
+<i class="fas fa-external-link-alt"></i> View Project
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: var(--space-md);">
+<span class="badge">Node.js</span>
+<span class="badge">Automation</span>
+<span class="badge">AI</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Domains Section -->
+<section id="domains" class="domains-section">
+<div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 var(--space-lg);">
+<h2 class="section-title">Domain Portfolio</h2>
+
+<div class="domains-grid">
+<!-- AI Core Digital -->
+<div class="domain-card">
+<div class="domain-icon">
+<i class="fas fa-brain"></i>
+</div>
+<h3>AI Core Digital</h3>
+<a href="https://aicoredigital.com" target="_blank" class="domain-url">
+aicoredigital.com
+</a>
+<p class="domain-description">
+Advanced AI solutions and digital transformation services.
+Specializing in machine learning implementations and intelligent system development.
+</p>
+<div style="margin-top: var(--space-md);">
+<span class="badge badge-primary">Active</span>
+<span class="badge">AI Solutions</span>
+</div>
+</div>
+
+<!-- Arab Visa Hustle -->
+<div class="domain-card">
+<div class="domain-icon">
+<i class="fas fa-passport"></i>
+</div>
+<h3>Arab Visa Hustle</h3>
+<a href="https://arabvisahustle.com" target="_blank" class="domain-url">
+arabvisahustle.com
+</a>
+<p class="domain-description">
+AI-powered visa processing system. Revolutionizing visa applications with
+intelligent automation and real-time tracking capabilities.
+</p>
+<div style="margin-top: var(--space-md);">
+<span class="badge badge-primary">Active</span>
+<span class="badge">AI Automation</span>
+</div>
+</div>
+
+<!-- Quick Sale Store -->
+<div class="domain-card">
+<div class="domain-icon">
+<i class="fas fa-store"></i>
+</div>
+<h3>Quick Sale Store</h3>
+<a href="https://cheikhquicksale.com" target="_blank" class="domain-url">
+cheikhquicksale.com
+</a>
+<p class="domain-description">
+E-commerce platform for fast transactions and digital product sales.
+Optimized for user experience and conversion rates.
+</p>
+<div style="margin-top: var(--space-md);">
+<span class="badge badge-primary">Active</span>
+<span class="badge">E-commerce</span>
+</div>
+</div>
+</div>
+
+<!-- Stores Subsection -->
+<div style="margin-top: var(--space-xl);">
+<h3 style="text-align: center; margin-bottom: var(--space-lg); color: var(--gh-text-primary); font-size: 24px;">
+E-commerce Stores
+</h3>
+<div class="domains-grid">
+<div class="domain-card">
+<div class="domain-icon" style="background: linear-gradient(135deg, #7B68EE, #9370DB);">
+<i class="fas fa-shopping-bag"></i>
+</div>
+<h3>AI Core Digital Store</h3>
+<a href="https://aicoredigital.myshopify.com" target="_blank" class="domain-url">
+aicoredigital.myshopify.com
+</a>
+<p class="domain-description">
+Shopify store offering AI tools, digital products, and technology
+solutions for businesses and developers.
+</p>
+</div>
+
+<div class="domain-card">
+<div class="domain-icon" style="background: linear-gradient(135deg, #FF6B6B, #FF8E8E);">
+<i class="fas fa-bolt"></i>
+</div>
+<h3>Cheikh Quick Sale</h3>
+<a href="https://cheikhquicksale.com" target="_blank" class="domain-url">
+cheikhquicksale.com
+</a>
+<p class="domain-description">
+Fast-track e-commerce platform specializing in quick digital sales
+and instant delivery solutions.
+</p>
+</div>
+
+<div class="domain-card">
+<div class="domain-icon" style="background: linear-gradient(135deg, #00FFAA, #00CC88);">
+<i class="fas fa-store"></i>
+</div>
+<h3>Ely Store</h3>
+<a href="https://elystore.com" target="_blank" class="domain-url">
+elystore.com
+</a>
+<p class="domain-description">
+Personal brand store featuring curated digital products,
+AI tools, and exclusive content.
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="domains-section" style="background: var(--gh-bg-secondary);">
+<div class="container" style="max-width: 800px; margin: 0 auto; padding: 0 var(--space-lg);">
+<h2 class="section-title">Get In Touch</h2>
+
+<div class="contact-container" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl);">
+<!-- Contact Info -->
+<div class="contact-info">
+<h3 style="font-size: 20px; margin-bottom: var(--space-lg); color: var(--gh-text-primary);">
+Contact Information
+</h3>
+
+<div style="display: flex; flex-direction: column; gap: var(--space-md);">
+<div class="contact-item" style="background: var(--gh-bg-tertiary); padding: var(--space-md); border-radius: 8px;">
+<div style="display: flex; align-items: center; gap: var(--space-md);">
+<div style="color: #00d4ff; font-size: 20px;">
+<i class="fas fa-envelope"></i>
+</div>
+<div>
+<div style="font-size: 14px; color: var(--gh-text-secondary);">Email</div>
+<div style="font-size: 16px; color: var(--gh-text-primary);">
+elycheikhmourid1@gmail.com
+</div>
+</div>
+</div>
+</div>
+
+<div class="contact-item" style="background: var(--gh-bg-tertiary); padding: var(--space-md); border-radius: 8px;">
+<div style="display: flex; align-items: center; gap: var(--space-md);">
+<div style="color: #00d4ff; font-size: 20px;">
+<i class="fas fa-phone"></i>
+</div>
+<div>
+<div style="font-size: 14px; color: var(--gh-text-secondary);">Phone</div>
+<div style="font-size: 16px; color: var(--gh-text-primary);">
++1 (804) 485-3384
+</div>
+</div>
+</div>
+</div>
+
+<div class="contact-item" style="background: var(--gh-bg-tertiary); padding: var(--space-md); border-radius: 8px;">
+<div style="display: flex; align-items: center; gap: var(--space-md);">
+<div style="color: #00d4ff; font-size: 20px;">
+<i class="fas fa-globe"></i>
+</div>
+<div>
+<div style="font-size: 14px; color: var(--gh-text-secondary);">Location</div>
+<div style="font-size: 16px; color: var(--gh-text-primary);">
+Remote • Available Worldwide
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Social Links -->
+<div style="margin-top: var(--space-xl);">
+<h4 style="font-size: 16px; margin-bottom: var(--space-md); color: var(--gh-text-primary);">
+Connect with me
+</h4>
+<div style="display: flex; gap: var(--space-md);">
+<a href="#" class="btn btn-secondary" style="padding: 8px 16px;">
+<i class="fab fa-linkedin"></i> LinkedIn
+</a>
+<a href="#" class="btn btn-secondary" style="padding: 8px 16px;">
+<i class="fab fa-github"></i> GitHub
+</a>
+<a href="#" class="btn btn-secondary" style="padding: 8px 16px;">
+<i class="fab fa-twitter"></i> Twitter
+</a>
+</div>
+</div>
+</div>
+
+<!-- Contact Form -->
+<div class="contact-form">
+<h3 style="font-size: 20px; margin-bottom: var(--space-lg); color: var(--gh-text-primary);">
+Send a Message
+</h3>
+
+<form id="contactForm" style="display: flex; flex-direction: column; gap: var(--space-md);">
+<div class="form-group">
+<input type="text"
+placeholder="Your Name"
+class="form-control"
+required>
+</div>
+
+<div class="form-group">
+<input type="email"
+placeholder="Your Email"
+class="form-control"
+required>
+</div>
+
+<div class="form-group">
+<input type="text"
+placeholder="Subject"
+class="form-control"
+required>
+</div>
+
+<div class="form-group">
+<textarea placeholder="Your Message"
+class="form-control"
+rows="5"
+required></textarea>
+</div>
+
+<button type="submit" class="btn btn-primary" style="width: 100%;">
+<i class="fas fa-paper-plane"></i> Send Message
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<!-- AI Chat System -->
+<div id="aiChat" class="ai-chat-container">
+<div class="chat-header">
+<h3><i class="fas fa-robot"></i> AI Assistant</h3>
+<button onclick="window.GitHubPortfolio.closeChat()"
+style="background: none; border: none; color: var(--gh-text-primary); cursor: pointer;">
+<i class="fas fa-times"></i>
+</button>
+</div>
+
+<div class="chat-body" id="chatBody">
+<!-- Messages will be added here -->
+</div>
+
+<div style="padding: var(--space-md); border-top: 1px solid var(--gh-border);">
+<input type="text"
+id="chatInput"
+placeholder="Ask about skills, projects, or contact info..."
+style="width: 100%; padding: 12px; border-radius: 6px; border: 1px solid var(--gh-border); background: var(--gh-bg-primary); color: var(--gh-text-primary);">
+<button onclick="window.GitHubPortfolio.sendChatMessage()"
+style="margin-top: 10px; width: 100%; padding: 12px; border-radius: 6px; background: var(--gh-green); border: none; color: white; cursor: pointer;">
+<i class="fas fa-paper-plane"></i> Send Message
+</button>
+</div>
+</div>
+
+<!-- AI Chat Button -->
+<button class="ai-chat-btn" onclick="window.GitHubPortfolio.toggleChat()">
+<i class="fas fa-robot"></i>
+</button>
+
+<!-- Footer -->
+<footer class="footer">
+<div class="footer-grid">
+<!-- About Footer -->
+<div class="footer-section">
+<h3>Ely Cheikh Mourid</h3>
+<p style="color: var(--gh-text-secondary); line-height: 1.6; margin-bottom: var(--space-md);">
+AI Data Annotator & Entrepreneur specializing in intelligent systems
+and digital solutions. Transforming ideas into reality with cutting-edge technology.
+</p>
+<div style="display: flex; gap: var(--space-md);">
+<a href="#" style="color: var(--gh-text-secondary); font-size: 18px;">
+<i class="fab fa-linkedin"></i>
+</a>
+<a href="#" style="color: var(--gh-text-secondary); font-size: 18px;">
+<i class="fab fa-github"></i>
+</a>
+<a href="#" style="color: var(--gh-text-secondary); font-size: 18px;">
+<i class="fab fa-twitter"></i>
+</a>
+<a href="#" style="color: var(--gh-text-secondary); font-size: 18px;">
+<i class="fab fa-codepen"></i>
+</a>
+</div>
+</div>
+
+<!-- Quick Links -->
+<div class="footer-section">
+<h3>Quick Links</h3>
+<ul class="footer-links">
+<li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+<li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+<li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
+<li><a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a></li>
+<li><a href="#domains"><i class="fas fa-globe"></i> Domains</a></li>
+</ul>
+</div>
+
+<!-- Contact Info -->
+<div class="footer-section">
+<h3>Contact Info</h3>
+<ul class="footer-links">
+<li>
+<a href="tel:+18044853384">
+<i class="fas fa-phone"></i> +1 (804) 485-3384
+</a>
+</li>
+<li>
+<a href="mailto:elycheikhmourid1@gmail.com">
+<i class="fas fa-envelope"></i> elycheikhmourid1@gmail.com
+</a>
+</li>
+<li>
+<i class="fas fa-map-marker-alt"></i> Remote Freelancer
+</li>
+</ul>
+</div>
+
+<!-- Business Hours -->
+<div class="footer-section">
+<h3>Business Hours</h3>
+<ul class="footer-links">
+<li><i class="fas fa-clock"></i> Monday - Friday: 9AM - 6PM</li>
+<li><i class="fas fa-clock"></i> Saturday: 10AM - 4PM</li>
+<li><i class="fas fa-clock"></i> Sunday: Emergency Only</li>
+<li><i class="fas fa-globe"></i> Timezone: EST (UTC-5)</li>
+</ul>
+</div>
+</div>
+
+<!-- Copyright -->
+<div class="copyright">
+<p>&copy; <span id="currentYear"></span> Ely Cheikh Mourid. All rights reserved.</p>
+<p style="margin-top: 8px; font-size: 12px; color: var(--gh-text-tertiary);">
+Designed with <i class="fas fa-heart" style="color: #f85149;"></i> and advanced AI integration
+</p>
+</div>
+</footer>
+
+<!-- JavaScript -->
+<script src="github-enhanced.js"></script>
+<script>
+// Initialize the portfolio when page loads
+document.addEventListener('DOMContentLoaded', function() {
+// Set current year in footer
+document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+// Initialize loading progress
+let progress = 0;
+const progressBar = document.getElementById('loadBar');
+const progressText = document.getElementById('loadProgress');
+
+const progressInterval = setInterval(() => {
+progress += 10;
+progressBar.style.width = progress + '%';
+progressText.textContent = progress + '%';
+
+if (progress >= 100) {
+clearInterval(progressInterval);
+}
+}, 200);
+});
+</script>
+</body>
+</html>
+
+On Mon, Jan 19, 2026 at 7:31 PM Ely cheikh Mourid <elycheikhmourid1@gmail.com> wrote:
+/* ============================================
